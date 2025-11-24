@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+</head>
+<body>
+	<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: wheat;
+        /* color: rgb(31, 12, 237); */
+        text-align: center;
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        background: whitesmoke;
+        padding: 40px 60px;
+        border-radius: 20px;
+        box-shadow: 0 8px 20px rgba(175, 19, 19, 0.3);
+        backdrop-filter: blur(10px);
+    }
+
+    h1 {
+        margin-bottom: 40px;
+        font-size: 32px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+    input[type]:focus {
+        border-color: #66a6ff;
+        outline: none;
+        box-shadow: 0 0 5px rgba(102,166,255,0.5);
+    }
+    input[type] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+    input[type="submit"]{
+        background-color: #66a6ff;
+    }
+    input[type="submit"]:hover {
+        background: #daf706;
+        transform: scale(1.05);
+    }
+
+</style>
+	
+	<center>
+		<h1>
+		 <div class="container">
+			<form action="clog" method="post">
+			UserName<input type="text" name="uname" ><br><br>
+			Password<input type="password" name="pwd"><br><br>
+			<input type="submit" value="Login"><br><br>
+			</form>
+			<a href="CustomerRegister.html">New Customer</a>
+		</h1>
+	
+</body>
+</html>

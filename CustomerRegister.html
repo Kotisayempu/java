@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<style>
+    body {
+        font-family: "Poppins", sans-serif;
+        display: flex;
+        background-color: #ccc;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+h1 {
+        color: #333;
+        margin-bottom: 30px;
+    }
+
+    input[type] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+
+        transition: 0.3s;
+    }
+
+    input[type]:focus {
+        border-color: #66a6ff;
+        outline: none;
+        box-shadow: 0 0 5px rgba(102,166,255,0.5);
+    }
+
+    input[type="submit"] {
+        background: #66a6ff;
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    input[type="submit"]:hover {
+        background: #daf706;
+        transform: scale(1.05);
+    }
+</style>
+
+	<center>
+		<h2>
+			<form action="reg" method="post">
+			UserName<input type="text" name="uname"><br>
+			Password<input type="password" name="pword"><br>
+			FirstName<input type="text" name="fname"><br>
+			LastName<input type="text" name="lname"><br>
+			Address<input type="text" name="addr"><br>
+			Mail<input type="text" name="mid"><br>
+			Mobile<input type="text" name="phno"><br>
+			<input type="submit" value="Register">
+			</form>
+		</h2>
+</body>
+</html>

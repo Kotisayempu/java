@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login Portal</title>
+<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: skyblue;
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        perspective: 1000px; /* Enables 3D depth */
+    }
+
+    .container {
+        text-align: center;
+        background-color: whitesmoke;
+        padding: 40px 60px;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        transform-style: preserve-3d;
+        animation: popup 1.2s ease-out forwards;
+        opacity: 0;
+    }
+    @keyframes popup {
+        0% {
+            transform: scale(0.5) rotateX(-40deg);
+            opacity: 0;
+        }
+        60% {
+            transform: scale(1.1) rotateX(10deg);
+            opacity: 1;
+        }
+        100% {
+            transform: scale(1) rotateX(0deg);
+            opacity: 1;
+        }
+    }
+
+    h1 {
+        color: #333;
+        margin-bottom: 30px;
+    }
+
+    a {
+        display: block;
+        font-size: 20px;
+        text-decoration: none;
+        color: #0078d7;
+        margin: 15px 0;
+        padding: 10px 0;
+        border: 2px solid #0078d7;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    }
+
+    a:hover {
+        background-color: #0078d7;
+        color: white;
+        transform: scale(1.05);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <h1>Select Login Type</h1>
+        <a href="AdminLogin.html">Admin Login</a>
+        <a href="CustomerLogin.html">Customer Login</a>
+    </div>
+</body>
+</html>
